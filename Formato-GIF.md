@@ -83,5 +83,6 @@ Exemplo em que a afirmação é falsa:
 ```
 ![](https://github.com/vibonadia/moodle/blob/main/gift/V-ou-F.png)
  
-
- 
+## Referências
+1. [GIFT format](https://docs.moodle.org/310/en/GIFT_format)
+2. [Importando arquivos no formato "GIFT"](https://unasus.moodle.ufsc.br/help.php?module=quiz&file=formatgift.html)
