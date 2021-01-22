@@ -61,9 +61,20 @@ Exemplo em que quatro afirmações são corretas:
 ## Resposta curta
 
 ```
+::NUMQUESTAO::[html]Exemplo de questão resposta curta. {=Resposta esperada. =resposta esperada}
 ```
 
 ## Verdadeiro ou Falso
+
+Exemplo em que a afirmação é verdadeira:
+```
+::NUMQUESTAO::[html]Este é um exemplo de questão de V ou F, e a afirmação é falsa.{T}
+```
+
+Exemplo em que a afirmação é falsa:
+```
+::NUMQUESTAO::[html]Este é um exemplo de questão de V ou F, e a afirmação é falsa.{F}
+```
 
  
 
