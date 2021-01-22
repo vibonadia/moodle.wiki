@@ -10,6 +10,7 @@ GIFT é um formato de arquivo que permite a criação de várias perguntas para 
 =Alternativa correta.
 }
 ```
+![](https://github.com/vibonadia/moodle/blob/main/gift/1-alternativa-correta.png)
 
 ## Mais de uma afirmação correta
 
@@ -23,6 +24,7 @@ Exemplo em que duas afirmações são corretas:
 ~Esta alternativa está incorreta.
 }
 ```
+![](https://github.com/vibonadia/moodle/blob/main/gift/2-opcoes-corretas.png)
 
 Exemplo em que quatro afirmações são corretas:
 
@@ -37,8 +39,8 @@ Exemplo em que quatro afirmações são corretas:
 ~Esta alternativa está incorreta.
 ~Esta alternativa está incorreta.
 }
-}
 ```
+![](https://github.com/vibonadia/moodle/blob/main/gift/4-opcoes-corretas.png)
 
 ## Associação 
 
@@ -50,7 +52,9 @@ Exemplo em que quatro afirmações são corretas:
 =Minas Gerais  -> MG
 }
 ```
+![](https://github.com/vibonadia/moodle/blob/main/gift/associacao.png)
 
+![](https://github.com/vibonadia/moodle/blob/main/gift/associacao-2.png)
 
 ## Dissertativa
 
@@ -64,18 +68,20 @@ Exemplo em que quatro afirmações são corretas:
 ::NUMQUESTAO::[html]Exemplo de questão resposta curta. {=Resposta esperada. =resposta esperada}
 ```
 
+![](https://github.com/vibonadia/moodle/blob/main/gift/resposta-curta.png)
+
 ## Verdadeiro ou Falso
 
 Exemplo em que a afirmação é verdadeira:
 ```
-::NUMQUESTAO::[html]Este é um exemplo de questão de V ou F, e a afirmação é falsa.{T}
+::NUMQUESTAO::[html]Este é um exemplo de questão de V ou F, e a afirmação é verdadeira.{T}
 ```
 
 Exemplo em que a afirmação é falsa:
 ```
 ::NUMQUESTAO::[html]Este é um exemplo de questão de V ou F, e a afirmação é falsa.{F}
 ```
-
+![](https://github.com/vibonadia/moodle/blob/main/gift/V-ou-F.png)
  
 
  
