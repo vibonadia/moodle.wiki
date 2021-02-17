@@ -20,8 +20,8 @@ Exemplo em que duas afirmações são corretas:
 ::NUMQUESTAO::[html]Exemplo de questão com mais de uma alternativa correta. {
 ~%50%Esta alternativa vale 50 por cento da questão.
 ~%50%Esta alternativa vale 50 por cento da questão.
-~Esta alternativa está incorreta.
-~Esta alternativa está incorreta.
+~%-50%Esta alternativa está incorreta (50% de desconto na nota).
+~%-50%Esta alternativa está incorreta (50% de desconto na nota).
 }
 ```
 ![](https://github.com/vibonadia/moodle/blob/main/gift/2-opcoes-corretas.png)
@@ -34,10 +34,10 @@ Exemplo em que quatro afirmações são corretas:
 ~%25%Esta alternativa vale 25 por cento da questão.
 ~%25%Esta alternativa vale 25 por cento da questão.
 ~%25%Esta alternativa vale 25 por cento da questão.
-~Esta alternativa está incorreta.
-~Esta alternativa está incorreta.
-~Esta alternativa está incorreta.
-~Esta alternativa está incorreta.
+~%-25%Esta alternativa está incorreta (25% de desconto na nota).
+~%-25%Esta alternativa está incorreta (25% de desconto na nota)..
+~%-25%Esta alternativa está incorreta (25% de desconto na nota).
+~%-25%Esta alternativa está incorreta (25% de desconto na nota).
 }
 ```
 ![](https://github.com/vibonadia/moodle/blob/main/gift/4-opcoes-corretas.png)
