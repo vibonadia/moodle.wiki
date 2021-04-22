@@ -10,7 +10,7 @@ GIFT é um formato de arquivo que permite a criação de várias perguntas para 
 =Alternativa correta.
 }
 ```
-![](https://github.com/vibonadia/moodle/blob/main/gift/1-alternativa-correta.png)
+![](https://github.com/vibonadia/moodle/blob/main/figuras-gift/1-alternativa-correta.png)
 
 ## Mais de uma afirmação correta
 
@@ -24,7 +24,7 @@ Exemplo em que duas afirmações são corretas:
 ~%-50%Esta alternativa está incorreta (50% de desconto na nota).
 }
 ```
-![](https://github.com/vibonadia/moodle/blob/main/gift/2-opcoes-corretas.png)
+![](https://github.com/vibonadia/moodle/blob/main/figuras-gift/2-opcoes-corretas.png)
 
 Exemplo em que quatro afirmações são corretas:
 
@@ -40,7 +40,7 @@ Exemplo em que quatro afirmações são corretas:
 ~%-25%Esta alternativa está incorreta (25% de desconto na nota).
 }
 ```
-![](https://github.com/vibonadia/moodle/blob/main/gift/4-opcoes-corretas.png)
+![](https://github.com/vibonadia/moodle/blob/main/figuras-gift/4-opcoes-corretas.png)
 
 ## Associação 
 
@@ -52,9 +52,9 @@ Exemplo em que quatro afirmações são corretas:
 =Minas Gerais  -> MG
 }
 ```
-![](https://github.com/vibonadia/moodle/blob/main/gift/associacao.png)
+![](https://github.com/vibonadia/moodle/blob/main/figuras-gift/associacao.png)
 
-![](https://github.com/vibonadia/moodle/blob/main/gift/associacao-2.png)
+![](https://github.com/vibonadia/moodle/blob/main/figuras-gift/associacao-2.png)
 
 ## Dissertativa
 
@@ -68,7 +68,7 @@ Exemplo em que quatro afirmações são corretas:
 ::NUMQUESTAO::[html]Exemplo de questão resposta curta. {=Resposta esperada. =resposta esperada}
 ```
 
-![](https://github.com/vibonadia/moodle/blob/main/gift/resposta-curta.png)
+![](https://github.com/vibonadia/moodle/blob/main/figuras-gift/resposta-curta.png)
 
 ## Verdadeiro ou Falso
 
@@ -81,7 +81,7 @@ Exemplo em que a afirmação é falsa:
 ```
 ::NUMQUESTAO::[html]Este é um exemplo de questão de V ou F, e a afirmação é falsa.{F}
 ```
-![](https://github.com/vibonadia/moodle/blob/main/gift/V-ou-F.png)
+![](https://github.com/vibonadia/moodle/blob/main/figuras-gift/V-ou-F.png)
  
 ## Referências
 1. [GIFT format](https://docs.moodle.org/310/en/GIFT_format)
